@@ -11,8 +11,5 @@
 		"strict": true,
 		"moduleResolution": "bundler"
 	},
-	"include": [
-		"src",
-		"*.ts"
-	]
+	"include": ["src", "*.ts"]
 }
